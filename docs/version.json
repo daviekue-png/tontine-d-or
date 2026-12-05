@@ -1,8 +1,8 @@
 {
-  "version": "2.1.1",
-  "build": "60",
-  "date": "17/11/2026",
-  "taille": 42524497,
-  "sha256": "70E7086DC0285F156DA0CA25D0DD36C330ABFE1DB74BBAA6687A3A628593BA9B",
+  "version": "2.2.0",
+  "build": "65",
+  "date": "05/12/2026",
+  "taille": 42765925,
+  "sha256": "5766E63E020AE8D9404A8C68C5A11D4BB968215296D9B397341A3583D46948D2",
   "fichier": "https://github.com/daviekue-png/tontine-d-or/releases/latest/download/tontine-d-or.apk"
 }
